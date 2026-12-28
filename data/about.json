@@ -1,0 +1,8 @@
+{
+  "type": "about",
+  "items": [
+    "Vishal Chopra — Personal Terminal Dashboard",
+    "Static multi-JSON architecture with localStorage overlay",
+    "Use 'save all' to export edits back to JSON"
+  ]
+}

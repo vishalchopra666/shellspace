@@ -1,0 +1,7 @@
+{
+  "type": "todo",
+  "items": [
+    { "id": 1, "text": "Ship static terminal dashboard", "done": false },
+    { "id": 2, "text": "Review Nifty 50 watchlist", "done": true }
+  ]
+}

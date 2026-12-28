@@ -1,0 +1,32 @@
+:root[data-theme="mac"] {
+  --bg-backdrop: #1e222a;
+  --bg-terminal: #1c1d21;
+  --bg-bar: #2b2d33;
+  --border: #3d4048;
+  --fg-primary: #f5f5f7;
+  --fg-muted: #a1a1aa;
+  --accent: #64d2ff;
+  --radius: 12px;
+}
+
+:root[data-theme="windows"] {
+  --bg-backdrop: #0b192c;
+  --bg-terminal: #0c0c0c;
+  --bg-bar: #1f1f1f;
+  --border: #333333;
+  --fg-primary: #cccccc;
+  --fg-muted: #858585;
+  --accent: #4cc2ff;
+  --radius: 4px;
+}
+
+:root[data-theme="linux"] {
+  --bg-backdrop: #170812;
+  --bg-terminal: #2c001e;
+  --bg-bar: #3d0c2d;
+  --border: #5e2750;
+  --fg-primary: #f2f2f2;
+  --fg-muted: #c9a7bf;
+  --accent: #4e9a06;
+  --radius: 8px;
+}

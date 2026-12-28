@@ -1,0 +1,11 @@
+{
+  "files": [
+    "about.json",
+    "bookmarks.json",
+    "memories.json",
+    "tasks.json",
+    "dev/js/i.md",
+    "dev/js/print.js",
+    "dev/js/greet.js"
+  ]
+}

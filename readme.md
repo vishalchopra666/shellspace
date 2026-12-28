@@ -77,3 +77,4 @@ All edits made via `mkdir`, `touch`, `rm`, or `todo` are stored in your browser'
 ## License
 
 Personal project by [Vishal Chopra](https://vishalchopra.in). Feel free to explore and adapt for your own personal web workspace.
+
